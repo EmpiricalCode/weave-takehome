@@ -140,6 +140,13 @@ export default function App() {
           Engineering<br />
           <em>Impact</em>
         </h1>
+        <p className="scoring-desc">
+          Contributors are scored by the quality and importance of their code changes over the last 90 days.
+          <strong> Code Survivability</strong> measures what percentage of lines added are still present in the codebase today —
+          code that gets replaced or reverted scores lower.
+          Changes are weighted by <strong> file category</strong>: product-facing code (APIs, frontend) counts for more than
+          infrastructure, tests, or config, reflecting direct business impact.
+        </p>
         {data && (
           <div className="header-meta">
             <span>{data.window.start} → {data.window.end}</span>
