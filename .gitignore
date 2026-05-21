@@ -1,0 +1,4 @@
+.env
+/posthog
+/dashboard/node_modules
+/src/venv

@@ -1,0 +1,849 @@
+{
+  "generated_at": "2026-05-21T19:42:04.600583+00:00",
+  "window": {
+    "start": "2026-02-20",
+    "end": "2026-05-21"
+  },
+  "contributors": [
+    {
+      "login": "cat-ph",
+      "name": "cat-ph",
+      "avatar_url": "https://avatars.githubusercontent.com/u/268578347?v=4",
+      "total_score": 10079.0,
+      "pr_count": 1,
+      "breakdown": {
+        "product": {
+          "surviving_loc": 1244,
+          "total_loc_added": 1244,
+          "survival_rate": 1.0,
+          "score": 6220.0
+        },
+        "tests": {
+          "surviving_loc": 1903,
+          "total_loc_added": 1903,
+          "survival_rate": 1.0,
+          "score": 3806.0
+        },
+        "config": {
+          "surviving_loc": 53,
+          "total_loc_added": 53,
+          "survival_rate": 1.0,
+          "score": 53.0
+        }
+      }
+    },
+    {
+      "login": "sakce",
+      "name": "sakce",
+      "avatar_url": "https://avatars.githubusercontent.com/u/49978945?v=4",
+      "total_score": 6948.0,
+      "pr_count": 2,
+      "breakdown": {
+        "product": {
+          "surviving_loc": 1338,
+          "total_loc_added": 1364,
+          "survival_rate": 0.9809,
+          "score": 6690.0
+        },
+        "infra": {
+          "surviving_loc": 11,
+          "total_loc_added": 11,
+          "survival_rate": 1.0,
+          "score": 33.0
+        },
+        "tests": {
+          "surviving_loc": 93,
+          "total_loc_added": 93,
+          "survival_rate": 1.0,
+          "score": 186.0
+        },
+        "config": {
+          "surviving_loc": 39,
+          "total_loc_added": 39,
+          "survival_rate": 1.0,
+          "score": 39.0
+        }
+      }
+    },
+    {
+      "login": "lucasheriques",
+      "name": "lucasheriques",
+      "avatar_url": "https://avatars.githubusercontent.com/u/12522524?v=4",
+      "total_score": 6904.0,
+      "pr_count": 1,
+      "breakdown": {
+        "product": {
+          "surviving_loc": 1228,
+          "total_loc_added": 1228,
+          "survival_rate": 1.0,
+          "score": 6140.0
+        },
+        "core_backend": {
+          "surviving_loc": 6,
+          "total_loc_added": 6,
+          "survival_rate": 1.0,
+          "score": 24.0
+        },
+        "infra": {
+          "surviving_loc": 30,
+          "total_loc_added": 30,
+          "survival_rate": 1.0,
+          "score": 90.0
+        },
+        "tests": {
+          "surviving_loc": 325,
+          "total_loc_added": 325,
+          "survival_rate": 1.0,
+          "score": 650.0
+        }
+      }
+    },
+    {
+      "login": "lricoy",
+      "name": "lricoy",
+      "avatar_url": "https://avatars.githubusercontent.com/u/2034367?v=4",
+      "total_score": 5815.0,
+      "pr_count": 1,
+      "breakdown": {
+        "product": {
+          "surviving_loc": 248,
+          "total_loc_added": 248,
+          "survival_rate": 1.0,
+          "score": 1240.0
+        },
+        "core_backend": {
+          "surviving_loc": 695,
+          "total_loc_added": 695,
+          "survival_rate": 1.0,
+          "score": 2780.0
+        },
+        "infra": {
+          "surviving_loc": 138,
+          "total_loc_added": 138,
+          "survival_rate": 1.0,
+          "score": 414.0
+        },
+        "tests": {
+          "surviving_loc": 680,
+          "total_loc_added": 680,
+          "survival_rate": 1.0,
+          "score": 1360.0
+        },
+        "config": {
+          "surviving_loc": 21,
+          "total_loc_added": 21,
+          "survival_rate": 1.0,
+          "score": 21.0
+        }
+      }
+    },
+    {
+      "login": "tatoalo",
+      "name": "tatoalo",
+      "avatar_url": "https://avatars.githubusercontent.com/u/2117114?v=4",
+      "total_score": 4623.365,
+      "pr_count": 2,
+      "breakdown": {
+        "product": {
+          "surviving_loc": 1,
+          "total_loc_added": 1,
+          "survival_rate": 1.0,
+          "score": 5.0
+        },
+        "core_backend": {
+          "surviving_loc": 742,
+          "total_loc_added": 747,
+          "survival_rate": 0.9933,
+          "score": 2948.365
+        },
+        "tests": {
+          "surviving_loc": 835,
+          "total_loc_added": 835,
+          "survival_rate": 1.0,
+          "score": 1670.0
+        }
+      }
+    },
+    {
+      "login": "nickbest-ph",
+      "name": "nickbest-ph",
+      "avatar_url": "https://avatars.githubusercontent.com/u/206742387?v=4",
+      "total_score": 4500.0,
+      "pr_count": 1,
+      "breakdown": {
+        "infra": {
+          "surviving_loc": 762,
+          "total_loc_added": 762,
+          "survival_rate": 1.0,
+          "score": 2286.0
+        },
+        "tests": {
+          "surviving_loc": 1101,
+          "total_loc_added": 1101,
+          "survival_rate": 1.0,
+          "score": 2202.0
+        },
+        "config": {
+          "surviving_loc": 12,
+          "total_loc_added": 12,
+          "survival_rate": 1.0,
+          "score": 12.0
+        }
+      }
+    },
+    {
+      "login": "frankh",
+      "name": "frankh",
+      "avatar_url": "https://avatars.githubusercontent.com/u/2088870?v=4",
+      "total_score": 2416.0,
+      "pr_count": 2,
+      "breakdown": {
+        "product": {
+          "surviving_loc": 467,
+          "total_loc_added": 467,
+          "survival_rate": 1.0,
+          "score": 2335.0
+        },
+        "core_backend": {
+          "surviving_loc": 6,
+          "total_loc_added": 6,
+          "survival_rate": 1.0,
+          "score": 24.0
+        },
+        "infra": {
+          "surviving_loc": 7,
+          "total_loc_added": 7,
+          "survival_rate": 1.0,
+          "score": 21.0
+        },
+        "tests": {
+          "surviving_loc": 18,
+          "total_loc_added": 18,
+          "survival_rate": 1.0,
+          "score": 36.0
+        }
+      }
+    },
+    {
+      "login": "pauldambra",
+      "name": "pauldambra",
+      "avatar_url": "https://avatars.githubusercontent.com/u/984817?v=4",
+      "total_score": 2347.1333,
+      "pr_count": 2,
+      "breakdown": {
+        "product": {
+          "surviving_loc": 423,
+          "total_loc_added": 423,
+          "survival_rate": 1.0,
+          "score": 2115.0
+        },
+        "core_backend": {
+          "surviving_loc": 5,
+          "total_loc_added": 5,
+          "survival_rate": 1.0,
+          "score": 20.0
+        },
+        "infra": {
+          "surviving_loc": 23,
+          "total_loc_added": 23,
+          "survival_rate": 1.0,
+          "score": 69.0
+        },
+        "tests": {
+          "surviving_loc": 50,
+          "total_loc_added": 50,
+          "survival_rate": 1.0,
+          "score": 100.0
+        },
+        "config": {
+          "surviving_loc": 45,
+          "total_loc_added": 47,
+          "survival_rate": 0.9574,
+          "score": 43.1333
+        }
+      }
+    },
+    {
+      "login": "Radu-Raicea",
+      "name": "Radu-Raicea",
+      "avatar_url": "https://avatars.githubusercontent.com/u/15457029?v=4",
+      "total_score": 2002.031,
+      "pr_count": 1,
+      "breakdown": {
+        "product": {
+          "surviving_loc": 266,
+          "total_loc_added": 266,
+          "survival_rate": 1.0,
+          "score": 1330.0
+        },
+        "core_backend": {
+          "surviving_loc": 36,
+          "total_loc_added": 36,
+          "survival_rate": 1.0,
+          "score": 144.0
+        },
+        "infra": {
+          "surviving_loc": 46,
+          "total_loc_added": 46,
+          "survival_rate": 1.0,
+          "score": 138.0
+        },
+        "tests": {
+          "surviving_loc": 21,
+          "total_loc_added": 21,
+          "survival_rate": 1.0,
+          "score": 42.0
+        },
+        "config": {
+          "surviving_loc": 350,
+          "total_loc_added": 352,
+          "survival_rate": 0.9943,
+          "score": 348.031
+        }
+      }
+    },
+    {
+      "login": "rnegron",
+      "name": "rnegron",
+      "avatar_url": "https://avatars.githubusercontent.com/u/4153103?v=4",
+      "total_score": 1991.0,
+      "pr_count": 3,
+      "breakdown": {
+        "product": {
+          "surviving_loc": 0,
+          "total_loc_added": 26,
+          "survival_rate": 0.0,
+          "score": 0.0
+        },
+        "infra": {
+          "surviving_loc": 322,
+          "total_loc_added": 322,
+          "survival_rate": 1.0,
+          "score": 966.0
+        },
+        "tests": {
+          "surviving_loc": 395,
+          "total_loc_added": 395,
+          "survival_rate": 1.0,
+          "score": 790.0
+        },
+        "config": {
+          "surviving_loc": 235,
+          "total_loc_added": 237,
+          "survival_rate": 0.9916,
+          "score": 235.0
+        }
+      }
+    },
+    {
+      "login": "ReeceJones",
+      "name": "ReeceJones",
+      "avatar_url": "https://avatars.githubusercontent.com/u/21371637?v=4",
+      "total_score": 1212.4012,
+      "pr_count": 4,
+      "breakdown": {
+        "product": {
+          "surviving_loc": 102,
+          "total_loc_added": 114,
+          "survival_rate": 0.8947,
+          "score": 491.131
+        },
+        "core_backend": {
+          "surviving_loc": 27,
+          "total_loc_added": 30,
+          "survival_rate": 0.9,
+          "score": 98.1
+        },
+        "infra": {
+          "surviving_loc": 12,
+          "total_loc_added": 12,
+          "survival_rate": 1.0,
+          "score": 36.0
+        },
+        "tests": {
+          "surviving_loc": 298,
+          "total_loc_added": 303,
+          "survival_rate": 0.9835,
+          "score": 586.1703
+        },
+        "config": {
+          "surviving_loc": 1,
+          "total_loc_added": 3,
+          "survival_rate": 0.3333,
+          "score": 1.0
+        }
+      }
+    },
+    {
+      "login": "sampennington",
+      "name": "sampennington",
+      "avatar_url": "https://avatars.githubusercontent.com/u/56024559?v=4",
+      "total_score": 602.0,
+      "pr_count": 3,
+      "breakdown": {
+        "product": {
+          "surviving_loc": 91,
+          "total_loc_added": 91,
+          "survival_rate": 1.0,
+          "score": 455.0
+        },
+        "core_backend": {
+          "surviving_loc": 22,
+          "total_loc_added": 22,
+          "survival_rate": 1.0,
+          "score": 88.0
+        },
+        "infra": {
+          "surviving_loc": 7,
+          "total_loc_added": 7,
+          "survival_rate": 1.0,
+          "score": 21.0
+        },
+        "tests": {
+          "surviving_loc": 19,
+          "total_loc_added": 19,
+          "survival_rate": 1.0,
+          "score": 38.0
+        }
+      }
+    },
+    {
+      "login": "arthurdedeus",
+      "name": "arthurdedeus",
+      "avatar_url": "https://avatars.githubusercontent.com/u/54866778?v=4",
+      "total_score": 587.0,
+      "pr_count": 1,
+      "breakdown": {
+        "product": {
+          "surviving_loc": 86,
+          "total_loc_added": 86,
+          "survival_rate": 1.0,
+          "score": 430.0
+        },
+        "core_backend": {
+          "surviving_loc": 8,
+          "total_loc_added": 8,
+          "survival_rate": 1.0,
+          "score": 32.0
+        },
+        "infra": {
+          "surviving_loc": 2,
+          "total_loc_added": 2,
+          "survival_rate": 1.0,
+          "score": 6.0
+        },
+        "tests": {
+          "surviving_loc": 50,
+          "total_loc_added": 50,
+          "survival_rate": 1.0,
+          "score": 100.0
+        },
+        "config": {
+          "surviving_loc": 19,
+          "total_loc_added": 19,
+          "survival_rate": 1.0,
+          "score": 19.0
+        }
+      }
+    },
+    {
+      "login": "MattBro",
+      "name": "MattBro",
+      "avatar_url": "https://avatars.githubusercontent.com/u/9833550?v=4",
+      "total_score": 576.0,
+      "pr_count": 2,
+      "breakdown": {
+        "product": {
+          "surviving_loc": 96,
+          "total_loc_added": 96,
+          "survival_rate": 1.0,
+          "score": 480.0
+        },
+        "core_backend": {
+          "surviving_loc": 1,
+          "total_loc_added": 1,
+          "survival_rate": 1.0,
+          "score": 4.0
+        },
+        "tests": {
+          "surviving_loc": 46,
+          "total_loc_added": 46,
+          "survival_rate": 1.0,
+          "score": 92.0
+        }
+      }
+    },
+    {
+      "login": "rodrigoi",
+      "name": "rodrigoi",
+      "avatar_url": "https://avatars.githubusercontent.com/u/233601?v=4",
+      "total_score": 527.0,
+      "pr_count": 1,
+      "breakdown": {
+        "product": {
+          "surviving_loc": 53,
+          "total_loc_added": 53,
+          "survival_rate": 1.0,
+          "score": 265.0
+        },
+        "tests": {
+          "surviving_loc": 131,
+          "total_loc_added": 131,
+          "survival_rate": 1.0,
+          "score": 262.0
+        }
+      }
+    },
+    {
+      "login": "posthog[bot]",
+      "name": "posthog[bot]",
+      "avatar_url": "https://avatars.githubusercontent.com/in/1203049?v=4",
+      "total_score": 495.0,
+      "pr_count": 3,
+      "breakdown": {
+        "product": {
+          "surviving_loc": 95,
+          "total_loc_added": 121,
+          "survival_rate": 0.7851,
+          "score": 475.0
+        },
+        "core_backend": {
+          "surviving_loc": 1,
+          "total_loc_added": 1,
+          "survival_rate": 1.0,
+          "score": 4.0
+        },
+        "tests": {
+          "surviving_loc": 7,
+          "total_loc_added": 7,
+          "survival_rate": 1.0,
+          "score": 14.0
+        },
+        "config": {
+          "surviving_loc": 2,
+          "total_loc_added": 2,
+          "survival_rate": 1.0,
+          "score": 2.0
+        }
+      }
+    },
+    {
+      "login": "Gilbert09",
+      "name": "Gilbert09",
+      "avatar_url": "https://avatars.githubusercontent.com/u/1459269?v=4",
+      "total_score": 468.0,
+      "pr_count": 1,
+      "breakdown": {
+        "product": {
+          "surviving_loc": 78,
+          "total_loc_added": 104,
+          "survival_rate": 0.75,
+          "score": 390.0
+        },
+        "tests": {
+          "surviving_loc": 39,
+          "total_loc_added": 39,
+          "survival_rate": 1.0,
+          "score": 78.0
+        }
+      }
+    },
+    {
+      "login": "eli-r-ph",
+      "name": "eli-r-ph",
+      "avatar_url": "https://avatars.githubusercontent.com/u/197809444?v=4",
+      "total_score": 337.0,
+      "pr_count": 1,
+      "breakdown": {
+        "core_backend": {
+          "surviving_loc": 1,
+          "total_loc_added": 1,
+          "survival_rate": 1.0,
+          "score": 4.0
+        },
+        "infra": {
+          "surviving_loc": 111,
+          "total_loc_added": 111,
+          "survival_rate": 1.0,
+          "score": 333.0
+        }
+      }
+    },
+    {
+      "login": "danielcarletti",
+      "name": "danielcarletti",
+      "avatar_url": "https://avatars.githubusercontent.com/u/13837907?v=4",
+      "total_score": 320.0,
+      "pr_count": 1,
+      "breakdown": {
+        "product": {
+          "surviving_loc": 64,
+          "total_loc_added": 64,
+          "survival_rate": 1.0,
+          "score": 320.0
+        }
+      }
+    },
+    {
+      "login": "mendral-app[bot]",
+      "name": "mendral-app[bot]",
+      "avatar_url": "https://avatars.githubusercontent.com/in/1975249?v=4",
+      "total_score": 232.0,
+      "pr_count": 2,
+      "breakdown": {
+        "infra": {
+          "surviving_loc": 40,
+          "total_loc_added": 40,
+          "survival_rate": 1.0,
+          "score": 120.0
+        },
+        "tests": {
+          "surviving_loc": 54,
+          "total_loc_added": 54,
+          "survival_rate": 1.0,
+          "score": 108.0
+        },
+        "config": {
+          "surviving_loc": 4,
+          "total_loc_added": 4,
+          "survival_rate": 1.0,
+          "score": 4.0
+        }
+      }
+    },
+    {
+      "login": "scheduled-actions-posthog[bot]",
+      "name": "scheduled-actions-posthog[bot]",
+      "avatar_url": "https://avatars.githubusercontent.com/in/2498586?v=4",
+      "total_score": 184.0,
+      "pr_count": 1,
+      "breakdown": {
+        "infra": {
+          "surviving_loc": 1,
+          "total_loc_added": 1,
+          "survival_rate": 1.0,
+          "score": 3.0
+        },
+        "config": {
+          "surviving_loc": 181,
+          "total_loc_added": 181,
+          "survival_rate": 1.0,
+          "score": 181.0
+        }
+      }
+    },
+    {
+      "login": "MattPua",
+      "name": "MattPua",
+      "avatar_url": "https://avatars.githubusercontent.com/u/3376526?v=4",
+      "total_score": 174.0,
+      "pr_count": 1,
+      "breakdown": {
+        "product": {
+          "surviving_loc": 6,
+          "total_loc_added": 32,
+          "survival_rate": 0.1875,
+          "score": 30.0
+        },
+        "tests": {
+          "surviving_loc": 72,
+          "total_loc_added": 72,
+          "survival_rate": 1.0,
+          "score": 144.0
+        }
+      }
+    },
+    {
+      "login": "xljones",
+      "name": "xljones",
+      "avatar_url": "https://avatars.githubusercontent.com/u/9535852?v=4",
+      "total_score": 163.0,
+      "pr_count": 1,
+      "breakdown": {
+        "infra": {
+          "surviving_loc": 11,
+          "total_loc_added": 11,
+          "survival_rate": 1.0,
+          "score": 33.0
+        },
+        "tests": {
+          "surviving_loc": 65,
+          "total_loc_added": 65,
+          "survival_rate": 1.0,
+          "score": 130.0
+        }
+      }
+    },
+    {
+      "login": "gesh",
+      "name": "gesh",
+      "avatar_url": "https://avatars.githubusercontent.com/u/6430745?v=4",
+      "total_score": 125.0,
+      "pr_count": 2,
+      "breakdown": {
+        "product": {
+          "surviving_loc": 15,
+          "total_loc_added": 15,
+          "survival_rate": 1.0,
+          "score": 75.0
+        },
+        "infra": {
+          "surviving_loc": 3,
+          "total_loc_added": 3,
+          "survival_rate": 1.0,
+          "score": 9.0
+        },
+        "tests": {
+          "surviving_loc": 18,
+          "total_loc_added": 18,
+          "survival_rate": 1.0,
+          "score": 36.0
+        },
+        "config": {
+          "surviving_loc": 5,
+          "total_loc_added": 5,
+          "survival_rate": 1.0,
+          "score": 5.0
+        }
+      }
+    },
+    {
+      "login": "gantoine",
+      "name": "gantoine",
+      "avatar_url": "https://avatars.githubusercontent.com/u/3247106?v=4",
+      "total_score": 108.1304,
+      "pr_count": 2,
+      "breakdown": {
+        "infra": {
+          "surviving_loc": 0,
+          "total_loc_added": 1,
+          "survival_rate": 0.0,
+          "score": 0.0
+        },
+        "tests": {
+          "surviving_loc": 17,
+          "total_loc_added": 23,
+          "survival_rate": 0.7391,
+          "score": 25.1304
+        },
+        "config": {
+          "surviving_loc": 83,
+          "total_loc_added": 83,
+          "survival_rate": 1.0,
+          "score": 83.0
+        }
+      }
+    },
+    {
+      "login": "webjunkie",
+      "name": "webjunkie",
+      "avatar_url": "https://avatars.githubusercontent.com/u/59713?v=4",
+      "total_score": 56.0,
+      "pr_count": 1,
+      "breakdown": {
+        "config": {
+          "surviving_loc": 56,
+          "total_loc_added": 56,
+          "survival_rate": 1.0,
+          "score": 56.0
+        }
+      }
+    },
+    {
+      "login": "luke-belton",
+      "name": "luke-belton",
+      "avatar_url": "https://avatars.githubusercontent.com/u/58511679?v=4",
+      "total_score": 54.0,
+      "pr_count": 1,
+      "breakdown": {
+        "core_backend": {
+          "surviving_loc": 10,
+          "total_loc_added": 10,
+          "survival_rate": 1.0,
+          "score": 40.0
+        },
+        "tests": {
+          "surviving_loc": 7,
+          "total_loc_added": 7,
+          "survival_rate": 1.0,
+          "score": 14.0
+        }
+      }
+    },
+    {
+      "login": "dependabot[bot]",
+      "name": "dependabot[bot]",
+      "avatar_url": "https://avatars.githubusercontent.com/in/29110?v=4",
+      "total_score": 27.0,
+      "pr_count": 2,
+      "breakdown": {
+        "config": {
+          "surviving_loc": 27,
+          "total_loc_added": 27,
+          "survival_rate": 1.0,
+          "score": 27.0
+        }
+      }
+    },
+    {
+      "login": "inkeep[bot]",
+      "name": "inkeep[bot]",
+      "avatar_url": "https://avatars.githubusercontent.com/in/2741245?v=4",
+      "total_score": 23.0,
+      "pr_count": 1,
+      "breakdown": {
+        "config": {
+          "surviving_loc": 23,
+          "total_loc_added": 23,
+          "survival_rate": 1.0,
+          "score": 23.0
+        }
+      }
+    },
+    {
+      "login": "VojtechBartos",
+      "name": "VojtechBartos",
+      "avatar_url": "https://avatars.githubusercontent.com/u/1526646?v=4",
+      "total_score": 10.0,
+      "pr_count": 1,
+      "breakdown": {
+        "product": {
+          "surviving_loc": 2,
+          "total_loc_added": 2,
+          "survival_rate": 1.0,
+          "score": 10.0
+        }
+      }
+    },
+    {
+      "login": "joshsny",
+      "name": "joshsny",
+      "avatar_url": "https://avatars.githubusercontent.com/u/7135900?v=4",
+      "total_score": 6.0,
+      "pr_count": 1,
+      "breakdown": {
+        "config": {
+          "surviving_loc": 6,
+          "total_loc_added": 6,
+          "survival_rate": 1.0,
+          "score": 6.0
+        }
+      }
+    },
+    {
+      "login": "robbie-c",
+      "name": "robbie-c",
+      "avatar_url": "https://avatars.githubusercontent.com/u/2056078?v=4",
+      "total_score": 1.0,
+      "pr_count": 1,
+      "breakdown": {
+        "config": {
+          "surviving_loc": 1,
+          "total_loc_added": 1,
+          "survival_rate": 1.0,
+          "score": 1.0
+        }
+      }
+    }
+  ]
+}
